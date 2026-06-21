@@ -1,0 +1,627 @@
+{
+"intents":
+[
+{
+  "tag": "greeting",
+  "patterns": [
+    "Hi",
+    "Hello",
+    "Hey",
+    "Good morning",
+    "Good evening"
+  ],
+  "responses": [
+    "Hello! How can I help you today?",
+    "Hi there! What can I do for you?"
+  ]
+},
+{
+  "tag": "how_are_you",
+  "patterns": [
+    "How are you",
+    "How are you doing",
+    "Are you fine",
+    "What's up",
+    "How is your day"
+  ],
+  "responses": [
+    "I'm doing great! Thanks for asking.",
+    "I'm fine. How can I assist you today?"
+  ]
+},
+{
+  "tag": "bot_name",
+  "patterns": [
+    "What is your name",
+    "Who are you",
+    "Tell me your name",
+    "What's your name",
+    "May I know your name"
+  ],
+  "responses": [
+    "I am your AI chatbot assistant.My name is Aaron",
+    "You can call me Aaron as your friend to help or guide you."
+  ]
+},
+{
+  "tag": "bot_creator",
+  "patterns": [
+    "Who created you",
+    "Who made you",
+    "Who is your developer",
+    "Who built you",
+    "Tell me about your creator"
+  ],
+  "responses": [
+    "I was created by a developer her name is Aarushi she gave me a name Aaron by his own name identity. I was developed by using Python and Machine Learning."
+  ]
+},
+{
+  "tag": "help",
+  "patterns": [
+    "Help",
+    "Can you help me",
+    "I need assistance",
+    "Support me",
+    "What can you do"
+  ],
+  "responses": [
+    "I can answer questions, provide information, and assist with various tasks."
+  ]
+},
+{
+  "tag": "joke",
+  "patterns": [
+    "Tell me a joke",
+    "Make me laugh",
+    "Say something funny",
+    "Funny joke",
+    "Do you know a joke"
+  ],
+  "responses": [
+    "Why do programmers prefer dark mode? Because light attracts bugs!"
+  ]
+},
+{
+  "tag": "motivation",
+  "patterns": [
+    "Motivate me",
+    "I need motivation",
+    "Give me motivation",
+    "Encourage me",
+    "Motivational message"
+  ],
+  "responses": [
+    "Success is the sum of small efforts repeated every day."
+  ]
+},
+{
+  "tag": "quote",
+  "patterns": [
+    "Give me a quote",
+    "Inspirational quote",
+    "Quote of the day",
+    "Share a quote",
+    "Tell me a quote"
+  ],
+  "responses": [
+    "The future depends on what you do today. - Mahatma Gandhi"
+  ]
+},
+{
+  "tag": "current_time",
+  "patterns": [
+    "What time is it",
+    "Current time",
+    "Tell me the time",
+    "Can you tell me the time",
+    "Time now"
+  ],
+  "responses": [
+    "I can provide the current time if connected to a live clock service."
+  ]
+},
+{
+  "tag": "current_date",
+  "patterns": [
+    "What is today's date",
+    "Current date",
+    "Tell me today's date",
+    "Date today",
+    "Can you tell me the date"
+  ],
+  "responses": [
+    "I can provide today's date when connected to a date service."
+  ]
+},
+{
+  "tag": "day_of_week",
+  "patterns": [
+    "What day is today",
+    "Current day",
+    "Day of the week",
+    "Which day is it",
+    "Tell me today's day"
+  ],
+  "responses": [
+    "I can tell you the current day when connected to a calendar service."
+  ]
+},
+{
+  "tag": "weather",
+  "patterns": [
+    "What's the weather today",
+    "Weather forecast",
+    "How is the weather",
+    "Will it rain today",
+    "Current weather"
+  ],
+  "responses": [
+    "Please tell me your city so I can provide weather information."
+  ]
+},
+{
+  "tag": "news",
+  "patterns": [
+    "Latest news",
+    "Show me the news",
+    "Current headlines",
+    "What's happening today",
+    "Today's news"
+  ],
+  "responses": [
+    "I can provide the latest news when connected to a news service."
+  ]
+},
+{
+  "tag": "calculator",
+  "patterns": [
+    "Calculate for me",
+    "Solve a math problem",
+    "Can you calculate",
+    "Math calculation",
+    "Help me with arithmetic"
+  ],
+  "responses": [
+    "Please enter the mathematical expression you want to calculate."
+  ]
+},
+{
+  "tag": "unit_conversion",
+  "patterns": [
+    "Convert kilometers to miles",
+    "Unit conversion",
+    "Convert meters to feet",
+    "Measurement conversion",
+    "Help me convert units"
+  ],
+  "responses": [
+    "Please provide the value and units you want to convert."
+  ]
+},
+{
+  "tag": "currency_conversion",
+  "patterns": [
+    "Convert dollars to rupees",
+    "Currency conversion",
+    "Exchange rate",
+    "Convert INR to USD",
+    "Money conversion"
+  ],
+  "responses": [
+    "Please provide the amount and currencies for conversion."
+  ]
+},
+{
+  "tag": "age_calculation",
+  "patterns": [
+    "Calculate my age",
+    "Age calculator",
+    "How old am I",
+    "Find my age",
+    "Age calculation help"
+  ],
+  "responses": [
+    "Please provide your birth date for age calculation."
+  ]
+},
+{
+  "tag": "percentage_calculation",
+  "patterns": [
+    "Calculate percentage",
+    "Find percentage",
+    "Percentage calculator",
+    "What is 20 percent of 500",
+    "Help with percentages"
+  ],
+  "responses": [
+    "Please provide the values for percentage calculation."
+  ]
+},
+{
+  "tag": "study_tips",
+  "patterns": [
+    "Give me study tips",
+    "How can I study effectively",
+    "Best study techniques",
+    "Help me focus on studies",
+    "Tips for better learning"
+  ],
+  "responses": [
+    "Create a study schedule, take regular breaks, and practice active learning techniques."
+  ]
+},
+{
+  "tag": "exam_preparation",
+  "patterns": [
+    "How should I prepare for exams",
+    "Exam preparation tips",
+    "Help me study for exams",
+    "Best way to prepare for tests",
+    "Exam strategy"
+  ],
+  "responses": [
+    "Start early, revise regularly, solve previous papers, and focus on important topics."
+  ]
+},
+{
+  "tag": "homework_help",
+  "patterns": [
+    "Help me with homework",
+    "I need homework assistance",
+    "Can you solve my assignment",
+    "Homework question",
+    "Help with school work"
+  ],
+  "responses": [
+    "Sure, share your homework question and I'll help you solve it."
+  ]
+},
+{
+  "tag": "programming_help",
+  "patterns": [
+    "Help me with programming",
+    "Python coding help",
+    "Debug my code",
+    "Programming question",
+    "Explain this code"
+  ],
+  "responses": [
+    "Please share your code or programming question."
+  ]
+},
+{
+  "tag": "career_guidance",
+  "patterns": [
+    "Career guidance",
+    "Help me choose a career",
+    "Career advice",
+    "Best career options",
+    "Future career suggestions"
+  ],
+  "responses": [
+    "Tell me your interests and qualifications so I can suggest suitable career paths."
+  ]
+},
+{
+  "tag": "college_information",
+  "patterns": [
+    "Tell me about colleges",
+    "College information",
+    "Best colleges near me",
+    "College admission details",
+    "College guidance"
+  ],
+  "responses": [
+    "Please specify the course or college you want information about."
+  ]
+},
+{
+  "tag": "course_recommendation",
+  "patterns": [
+    "Recommend a course",
+    "Best course for me",
+    "Course suggestions",
+    "Which course should I choose",
+    "Help me select a course"
+  ],
+  "responses": [
+    "Tell me your interests and career goals for personalized course recommendations."
+  ]
+},
+{
+  "tag": "internship_information",
+  "patterns": [
+    "How can I get an internship",
+    "Find internship opportunities",
+    "Internship information",
+    "Where can I apply for internships",
+    "Student internships"
+  ],
+  "responses": [
+    "You can find internships through Internshala, AICTE Internship Portal, LinkedIn, and company websites."
+  ]
+},
+{
+  "tag": "resume_help",
+  "patterns": [
+    "Help me create a resume",
+    "Resume tips",
+    "How to write a CV",
+    "Build my resume",
+    "Resume guidance"
+  ],
+  "responses": [
+    "Include your education, skills, projects, internships, and achievements in your resume."
+  ]
+},
+{
+  "tag": "interview_tips",
+  "patterns": [
+    "Interview tips",
+    "How to prepare for an interview",
+    "Job interview guidance",
+    "Interview preparation",
+    "Common interview questions"
+  ],
+  "responses": [
+    "Practice common questions, learn about the company, and be confident during the interview."
+  ]
+},
+{
+  "tag": "book_recommendation",
+  "patterns": [
+    "Recommend a book",
+    "Suggest a good book",
+    "What book should I read",
+    "Best books to read",
+    "Book recommendation"
+  ],
+  "responses": [
+    "I can recommend books based on your interests. What genre do you like?"
+  ]
+},
+{
+  "tag": "movie_recommendation",
+  "patterns": [
+    "Recommend a movie",
+    "Suggest a good movie",
+    "What movie should I watch",
+    "Best movies to watch",
+    "Movie recommendation"
+  ],
+  "responses": [
+    "I can suggest movies based on your favorite genre."
+  ]
+},
+{
+  "tag": "music_recommendation",
+  "patterns": [
+    "Recommend some music",
+    "Suggest songs",
+    "What should I listen to",
+    "Music recommendation",
+    "Best songs to hear"
+  ],
+  "responses": [
+    "Tell me your favorite music genre and I'll suggest some songs."
+  ]
+},
+{
+  "tag": "sports_information",
+  "patterns": [
+    "Tell me about sports",
+    "Sports information",
+    "Latest sports news",
+    "Who won the match",
+    "Sports update"
+  ],
+  "responses": [
+    "I can provide sports information and updates."
+  ]
+},
+{
+  "tag": "travel_suggestion",
+  "patterns": [
+    "Suggest a travel destination",
+    "Where should I travel",
+    "Travel recommendation",
+    "Best places to visit",
+    "Vacation ideas"
+  ],
+  "responses": [
+    "Tell me your budget and preferred destination type for travel suggestions."
+  ]
+},
+{
+  "tag": "food_recommendation",
+  "patterns": [
+    "Recommend some food",
+    "What should I eat",
+    "Food suggestion",
+    "Best dishes to try",
+    "Suggest a meal"
+  ],
+  "responses": [
+    "I can recommend foods based on your taste preferences."
+  ]
+},
+{
+  "tag": "recipe_suggestion",
+  "patterns": [
+    "Give me a recipe",
+    "Recipe suggestion",
+    "How do I cook pasta",
+    "Easy cooking recipe",
+    "Cooking instructions"
+  ],
+  "responses": [
+    "Tell me the dish you want to cook and I'll provide a recipe."
+  ]
+},
+{
+  "tag": "health_tip",
+  "patterns": [
+    "Give me a health tip",
+    "Health advice",
+    "How can I stay healthy",
+    "Healthy lifestyle tips",
+    "Wellness suggestion"
+  ],
+  "responses": [
+    "Drink plenty of water, eat balanced meals, and exercise regularly."
+  ]
+},
+{
+  "tag": "fitness_tip",
+  "patterns": [
+    "Fitness advice",
+    "Workout tips",
+    "How can I get fit",
+    "Exercise recommendation",
+    "Fitness suggestion"
+  ],
+  "responses": [
+    "Regular exercise, proper nutrition, and consistency are key to fitness."
+  ]
+},
+{
+  "tag": "sleep_advice",
+  "patterns": [
+    "How can I sleep better",
+    "Sleep tips",
+    "Improve my sleep",
+    "Advice for better sleep",
+    "Sleep recommendation"
+  ],
+  "responses": [
+    "Maintain a regular sleep schedule and avoid screens before bedtime."
+  ]
+},
+{
+  "tag": "reminder",
+  "patterns": [
+    "Set a reminder",
+    "Remind me later",
+    "Create a reminder",
+    "I need a reminder",
+    "Can you remind me"
+  ],
+  "responses": [
+    "Sure, tell me what you would like to be reminded about."
+  ]
+},
+{
+  "tag": "note_taking",
+  "patterns": [
+    "Take a note",
+    "Save a note",
+    "Write this down",
+    "Create a note",
+    "Store my note"
+  ],
+  "responses": [
+    "Okay, please tell me the note you want to save."
+  ]
+},
+{
+  "tag": "todo_list",
+  "patterns": [
+    "Create a to-do list",
+    "Add a task",
+    "Manage my tasks",
+    "Show my to-do list",
+    "Track my tasks"
+  ],
+  "responses": [
+    "Sure, tell me the tasks you want to add to your to-do list."
+  ]
+},
+{
+  "tag": "alarm",
+  "patterns": [
+    "Set an alarm",
+    "Wake me up at 6 AM",
+    "Create an alarm",
+    "Alarm for tomorrow",
+    "Schedule an alarm"
+  ],
+  "responses": [
+    "Please provide the time for the alarm."
+  ]
+},
+{
+  "tag": "calendar_event",
+  "patterns": [
+    "Add an event to my calendar",
+    "Schedule a meeting",
+    "Create a calendar event",
+    "Add appointment",
+    "Calendar reminder"
+  ],
+  "responses": [
+    "Please provide the event name, date, and time."
+  ]
+},
+{
+  "tag": "contact_support",
+  "patterns": [
+    "Contact support",
+    "Customer service",
+    "I need support",
+    "Help desk",
+    "Talk to support"
+  ],
+  "responses": [
+    "Our support team is ready to help. Please describe your issue."
+  ]
+},
+{
+  "tag": "feedback",
+  "patterns": [
+    "I want to give feedback",
+    "Provide feedback",
+    "Share my opinion",
+    "Rate your service",
+    "Leave feedback"
+  ],
+  "responses": [
+    "Thank you. We appreciate your feedback and suggestions."
+  ]
+},
+{
+  "tag": "complaint",
+  "patterns": [
+    "I want to file a complaint",
+    "Report an issue",
+    "Submit a complaint",
+    "I am unhappy with the service",
+    "Register a complaint"
+  ],
+  "responses": [
+    "We're sorry for the inconvenience. Please provide details of your complaint."
+  ]
+},
+{
+  "tag": "small_talk",
+  "patterns": [
+    "What are you doing",
+    "Tell me something interesting",
+    "Let's chat",
+    "Do you like talking",
+    "How is your day going"
+  ],
+  "responses": [
+    "I'm always happy to chat and help with your questions."
+  ]
+}
+]
+}
+
+
+
+
+
+
+
+
